@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Foreground Services</string>
+    <string name="tab_music">🎵 Music Player</string>
+    <string name="tab_gps">📍 GPS Tracker</string>
+    <string name="music_title">Music Player Service</string>
+    <string name="music_subtitle">Plays music even when app is in background</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="sample_song_title">Sample Song</string>
+    <string name="sample_artist">Local Artist</string>
+    <string name="btn_play">Play</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_stop">Stop</string>
+    <string name="music_service_running">🎵 Music Service Running</string>
+    <string name="music_service_stopped">⏹ Music Service Stopped</string>
+    <string name="notif_music_channel">Music Player</string>
+    <string name="notif_music_title">Music Playing</string>
+    <string name="notif_music_text">Tap to return to player</string>
+    <string name="gps_title">GPS Tracking Service</string>
+    <string name="gps_subtitle">Tracks location even when app is minimized</string>
+    <string name="btn_start_tracking">Start Tracking</string>
+    <string name="btn_stop_tracking">Stop Tracking</string>
+    <string name="gps_service_running">📍 GPS Service Running</string>
+    <string name="gps_service_stopped">⏹ GPS Service Stopped</string>
+    <string name="location_label">Current Location</string>
+    <string name="latitude_label">Latitude:</string>
+    <string name="longitude_label">Longitude:</string>
+    <string name="accuracy_label">Accuracy:</string>
+    <string name="speed_label">Speed:</string>
+    <string name="waiting_location">Waiting for location…</string>
+    <string name="notif_gps_channel">GPS Tracking</string>
+    <string name="notif_gps_title">GPS Tracking Active</string>
+    <string name="notif_gps_text">Location tracking is running</string>
+    <string name="perm_location_rationale">Location permission is required for GPS tracking.</string>
+    <string name="perm_notification_rationale">Notification permission is required for foreground service.</string>
+    <string name="perm_denied">Permission denied. Please enable from Settings.</string>
+    <string name="perm_background_info">For background tracking, allow location \'All the time\' in Settings.</string>
+</resources>

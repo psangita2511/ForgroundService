@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F5F5F5</color>
+    <color name="black">#000000</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="error">#F44336</color>
+    <color name="gps_light">#E3F2FD</color>
+    <color name="gps_primary">#1565C0</color>
+    <color name="gps_primary_dark">#0D47A1</color>
+    <color name="music_light">#E0F2F1</color>
+    <color name="music_primary">#00BFA5</color>
+    <color name="music_primary_dark">#00897B</color>
+    <color name="playing_indicator">#FF5722</color>
+    <color name="primary">#00BFA5</color>
+    <color name="primary_dark">#00897B</color>
+    <color name="success">#4CAF50</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="tab_selected">#00BFA5</color>
+    <color name="tab_unselected">#9E9E9E</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="accuracy_label">Accuracy:</string>
+    <string name="app_name">Foreground Services</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_play">Play</string>
+    <string name="btn_start_tracking">Start Tracking</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_stop_tracking">Stop Tracking</string>
+    <string name="gps_service_running">📍 GPS Service Running</string>
+    <string name="gps_service_stopped">⏹ GPS Service Stopped</string>
+    <string name="gps_subtitle">Tracks location even when app is minimized</string>
+    <string name="gps_title">GPS Tracking Service</string>
+    <string name="latitude_label">Latitude:</string>
+    <string name="location_label">Current Location</string>
+    <string name="longitude_label">Longitude:</string>
+    <string name="music_service_running">🎵 Music Service Running</string>
+    <string name="music_service_stopped">⏹ Music Service Stopped</string>
+    <string name="music_subtitle">Plays music even when app is in background</string>
+    <string name="music_title">Music Player Service</string>
+    <string name="notif_gps_channel">GPS Tracking</string>
+    <string name="notif_gps_text">Location tracking is running</string>
+    <string name="notif_gps_title">GPS Tracking Active</string>
+    <string name="notif_music_channel">Music Player</string>
+    <string name="notif_music_text">Tap to return to player</string>
+    <string name="notif_music_title">Music Playing</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="perm_background_info">For background tracking, allow location \'All the time\' in Settings.</string>
+    <string name="perm_denied">Permission denied. Please enable from Settings.</string>
+    <string name="perm_location_rationale">Location permission is required for GPS tracking.</string>
+    <string name="perm_notification_rationale">Notification permission is required for foreground service.</string>
+    <string name="sample_artist">Local Artist</string>
+    <string name="sample_song_title">Sample Song</string>
+    <string name="speed_label">Speed:</string>
+    <string name="tab_gps">📍 GPS Tracker</string>
+    <string name="tab_music">🎵 Music Player</string>
+    <string name="waiting_location">Waiting for location…</string>
+    <style name="Theme.ForegroundService" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

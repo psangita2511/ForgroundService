@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\drawable_ic_play.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\drawable\\ic_play.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\layout_fragment_gps_tracking.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\layout\\fragment_gps_tracking.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\raw_sample_music.mp3.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\raw\\sample_music.mp3"
+    },
+    {
+        "merged": "com.example.foregroundservice.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.foregroundservice.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\drawable_ic_location.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\drawable_ic_launcher.png.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\drawable\\ic_launcher.png"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\drawable_bg_card.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\drawable_ic_pause.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\drawable\\ic_pause.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\drawable_bg_button_outline.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\drawable\\bg_button_outline.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\drawable_bg_button.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\drawable\\bg_button.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\drawable_ic_stop.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\drawable\\ic_stop.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\drawable_bg_button_gps.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\drawable\\bg_button_gps.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\layout_fragment_music_player.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\layout\\fragment_music_player.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\drawable_bg_circle.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\drawable\\bg_circle.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-debug-4:\\layout_activity_main.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.11.1\\com.example.foregroundservice.app-main-6:\\layout\\activity_main.xml"
+    }
+]
